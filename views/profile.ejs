@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+</head>
+<body>
+
+  <ol class="breadcrumb">
+		<li class="breadcrumb-item"><a href="/">Home</a></li>
+		<li class="breadcrumb-item active">Profile</li>
+	</ol>
+
+  <div class="container">
+    <div class="row">
+      <h1 class="col-12 mt-4 mb-4">User Profile</h1>
+    </div> <!-- .row -->
+  </div> <!-- .container -->
+  
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <table class="table table-responsive">
+          <tr>
+            <th class="text-right">User ID:</th>
+            <td>
+              <%= user.user_id %>
+            </td>
+          </tr>
+          <tr>
+            <th class="text-right">Username:</th>
+            <td>
+              <%= user.username %>
+            </td>
+          </tr>
+          <tr>
+            <th class="text-right">Email:</th>
+            <td>
+              <%= user.email %>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="col-12">
+        <a href="/" class="btn btn-outline-primary btn-sm">Home</a>
+        <a href="/logout" class="btn btn-outline-secondary btn-sm">Logout</a>
+      </div>
+    </div> <!-- .row -->
+  </div> <!-- .container -->
+</body>
+</html>

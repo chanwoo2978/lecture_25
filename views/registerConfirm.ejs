@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration Confirmation</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+</head>
+<body>
+
+  <ol class="breadcrumb">
+		<li class="breadcrumb-item"><a href="/">Home</a></li>
+		<li class="breadcrumb-item active">Register</li>
+	</ol>
+
+  <div class="container">
+    <div class="row">
+      <h1 class="col-12 mt-4">User Registration</h1>
+    </div> <!-- .row -->
+  </div> <!-- .container -->
+
+  <div class="container">
+
+    <div class="row mt-4">
+      <div class="col-12">
+
+        <% if (typeof(error) != 'undefined' && error) {%>
+
+          <div class="text-danger"><%= error %></div>
+
+        <% } else { %>
+
+          <div class="text-success"><%= username %> was successfully registered.</div>
+        
+        <% } %>
+       
+    </div> <!-- .col -->
+  </div> <!-- .row -->
+
+  <div class="row mt-4 mb-4">
+    <div class="col-12">
+      <a href="/Register" role="button" class="btn btn-outline-secondary">Register Form</a>
+      <a href="/login" role="button" class="btn btn-outline-secondary ml-2">Login</a>
+    </div> <!-- .col -->
+  </div> <!-- .row -->
+
+</div> <!-- .container -->
+
+</body>
+</html>
